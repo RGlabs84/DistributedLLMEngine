@@ -48,7 +48,7 @@ A token is a piece of a word. These figures are from our own machines.
 |---|---|
 | Writing speed, two AMD BC-160 cards (8 GB each) beside an Intel Celeron J4105 | **43.5** tokens a second with 3.0.2, **36.6** with 3.0.1 (Qwen3.6 35B, its smallest version) |
 | An 80B model over two computers: those two cards and two AMD MI25 (16 GB each) across a wired home network | **29** tokens a second writing code (3.0.1) |
-| The top model, Qwen4 35B (its Q6 version), on those four cards | **12 to 29** tokens a second writing (3.0.2) |
+| The top model, Qwen4 35B (its Q6 version), on those four cards | **11 to 29** tokens a second writing (3.0.2) |
 | A short question while somebody else's long text (17,000 tokens) is being read, on those four cards | first word after **6 seconds**, **62** before (3.0.2) |
 | The second computer is shut down properly while the 80B model is answering | the answer is finished, and a smaller model answers **104 seconds** later (3.0.2) |
 | NVIDIA's CUDA engine against Vulkan on a GeForce RTX 4070 | about **40%** faster writing, **85%** faster reading (2.7.0) |
