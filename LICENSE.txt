@@ -1,0 +1,24 @@
+DLNE Free Use Licence, version 1.0
+Copyright (C) 2026 Ross Gilson / RGlabs. All rights reserved except as granted here.
+
+"DLNE" means the programs, apps, editor extensions and documents that Ross Gilson / RGlabs publishes under that name with this licence:
+the dlne program, DLNE Donate, DLNE Code Assistant and DLNE Chat.
+
+1. You may download, install and use DLNE free of charge, at home or in a business, on as many machines as you like.
+2. You may pass on unchanged copies of a published release, free of charge, together with this licence.
+3. You may not, without written permission: sell DLNE or charge for access to it as a product; publish changed versions of it; or
+   remove its copyright notices. Using DLNE in your work, paid work included, is allowed.
+4. The source code of DLNE is not part of what you get, and this licence gives no right to it.
+5. What you make with DLNE (your code, chats, pictures, files and settings) is yours, as far as the licence of the model that helped
+   to make it allows. The models are made by others and have their own licences.
+6. DLNE contains and is delivered with programs, libraries and data of others. They stay under their own licences, listed in
+   THIRD-PARTY.md and THIRD-PARTY-LICENSES.txt. Nothing here takes away a right those licences give you. That includes the right
+   to change a library that is under such a licence and to look into how DLNE works with it, where that licence says so.
+7. The public DLNE server and its shared network are a service, not a part of the programs. This licence gives no right to that
+   service: it has its own limits, and it may change or stop.
+8. This licence ends for you if you break it. It comes back when you stop doing so within 30 days of learning of it.
+9. DLNE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. As far as the law allows, Ross Gilson / RGlabs is not liable for damage that
+   comes from its use. Answers written by an AI model can be wrong: check what matters before you rely on it.
+
+Versions of DLNE up to 3.0.1, and of DLNE Code Assistant up to 1.10.0, were published under the MIT licence. Copies of those versions
+keep that licence.
